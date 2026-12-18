@@ -1,0 +1,245 @@
+
+:root {
+  color-scheme: dark;
+  --bg: #292929;
+  --surface: #333333;
+  --surface-muted: #383838;
+  --text: #c9c4bd;
+  --muted: #99948e;
+  --accent: #d58b65;
+  --link: #d58b65;
+  --line: #494949;
+  --code-bg: #242424;
+  --shadow: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0.25;
+  background: var(--bg);
+  color: #b3b1b1;
+  font-family: "Adelle", "Roboto Slab", "DejaVu Serif",
+               Georgia, "Times New Roman", sans-serif;
+  font-size: 15px;
+  line-height: 1.33;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.container {
+  width: min(1100px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.site-header {
+  background: #292929;
+  border-bottom: 1px solid #3d3d3d;
+}
+
+.hero {
+  padding: 32px 0 27px;
+}
+
+.wordmark {
+  display: inline-block;
+  color: #c9c9c9;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 700;
+  letter-spacing: -.04em;
+  text-decoration: none;
+}
+
+.wordmark::before {
+  content: "git ";
+  color: var(--accent);
+  font-family: Georgia, serif;
+  font-weight: 700;
+}
+
+.tagline {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.tagline span {
+  color: var(--accent);
+  padding: 0 4px;
+}
+
+.github-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 14px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background: #303030;
+  color: var(--text);
+  font-family: Georgia, serif;
+  font-size: 13px;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.github-button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: #38312e;
+}
+
+.github-button svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.content {
+  padding: 34px 0 62px;
+}
+
+.section {
+  margin: 0 0 28px;
+  padding: 0 0 22px;
+  border-bottom: 1px solid #414141;
+}
+
+.section:last-child {
+  border-bottom: 0;
+}
+
+h1, h2 {
+  font-family: "Adelle", "Roboto Slab", "DejaVu Serif",
+               Georgia, "Times New Roman", sans-serif;
+}
+p {
+  margin: 0 0 13px;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+  transition: color .18s ease;
+}
+
+a:hover {
+  color: #efad82;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.detail-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.detail-list li {
+  margin: 6px 0;
+  padding-left: 17px;
+  position: relative;
+}
+
+.detail-list li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+strong {
+  color: #ded8d1;
+  font-weight: 700;
+}
+
+.entry {
+  margin: 0 0 14px;
+  padding: 11px 14px;
+  border: 1px solid #464646;
+  border-radius: 2px;
+  background: #303030;
+}
+
+.entry-title {
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.entry-title a {
+  color: var(--accent);
+}
+
+.meta, .muted {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.post-placeholder {
+  color: var(--accent);
+}
+
+.post-placeholder span {
+  color: var(--muted);
+}
+
+.connect p {
+  margin: 5px 0;
+}
+
+.connect p span,
+.post span {
+  color: var(--accent);
+}
+
+.footer {
+  padding: 16px 0 25px;
+  border-top: 1px solid #414141;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+::selection {
+  background: #76503e;
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: min(100% - 34px, 1100px);
+  }
+
+  .hero {
+    padding: 27px 0 23px;
+  }
+
+  .content {
+    padding-top: 26px;
+  }
+
+  h1, h2 {
+    font-size: 21px;
+  }
+
+  body {
+    font-size: 14px;
+  }
+
+  .entry {
+    padding: 12px;
+  }
+}
